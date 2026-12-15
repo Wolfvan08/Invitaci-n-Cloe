@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Language" content="es-mx">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap - Prebuilt Layout</title>
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap-5.3.8.css" rel="stylesheet">
+<style>
+body {
+    background-color: #D8BFD8;
+    opacity: 0;
+    animation: desvanecer 3s ease-in-out forwards;
+}
+
+@keyframes desvanecer {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+</style>
+	  
+</head>
+<body> 
+	  <h2>🎉MI PRESENTACIÓN</h2>
+
+<p>📅 Fecha: 16 de enero de 2027</p>
+<p>🕗 Hora: 2:00 PM</p>
+<p>📍 Lugar: Calle Liborio Crespo, Manzana 3, Lote 8, Colonia Ampliación Santa Martha Sur, Iztapalapa, Ciudad de México
+	<a href="https://maps.app.goo.gl/tVkprVfsckJHWAf47" 
+   target="_blank">
+   📍 VER UBICACIÓN EN GOOGLE MAPS
+</a></p>
+	  <h2>🎉 Cuenta regresiva para nuestro evento</h2>
+
+<h1 id="contador"></h1>
+
+<script>
+const fechaEvento = new Date("2027-01-16T14:00:00-06:00").getTime();
+
+function actualizarContador() {
+    const ahora = new Date().getTime();
+    const diferencia = fechaEvento - ahora;
+
+    if (diferencia <= 0) {
+        document.getElementById("contador").innerHTML =
+            "🎉 ¡El evento ha comenzado!";
+        return;
+    }
+
+    const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+    const horas = Math.floor((diferencia / (1000 * 60 * 60)) % 24);
+    const minutos = Math.floor((diferencia / (1000 * 60)) % 60);
+    const segundos = Math.floor((diferencia / 1000) % 60);
+
+    document.getElementById("contador").innerHTML =
+        dias + " días : " +
+        horas + " horas : " +
+        minutos + " minutos : " +
+        segundos + " segundos";
+}
+
+actualizarContador();
+setInterval(actualizarContador, 1000);
+</script>
+		  <audio autoplay loop>
+    <source src="audio/Untitled.wav" type="audio/wav">
+</audio>
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+   <a class="navbar-brand" href="#"><br>
+   </a>
+   <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+   </button>
+   <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">Home <span class="visually-hidden">(current)</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Fiesta<br>
+        </a>
+      </li>
+    </ul>
+    <form class="d-flex">
+</form>
+   </div>
+   </nav>
+  <div class="p-5 mb-4 rounded-3 text-center" style="background-color: #E6E6FA;">
+	   
+     <blockquote>
+       <blockquote> 
+		   <strong>TE INVITO A MI PRESENTACION&nbsp;</strong> &nbsp;&nbsp; </blockquote>
+    </blockquote><em><strong>
+<h1 class="nombre">
+Cloe Ainara Hernández González
+</h1></strong></em><img src="imagenes/20230830_080238.jpg">
+		<h1><strong>&nbsp;Eres muy importante para mi,</strong></h1>
+		<h1><strong>no puedo decir cuanto,</strong></h1>
+		<h1><strong>Solamente te puedo escribir,</strong></h1>
+		<h1><strong>que si te invito es por algo.</strong></h1>
+		<p>&nbsp;</p>
+</div>
+  <hr>
+  <div class="container"> <br>
+<br>
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card">
+        <img src="../20230805_113901.jpg" alt="Card image cap" width="300" height="416" class="card-img-top">
+        <div class="card-body">
+<p class="card-text">Muchos no me conocían,</p>
+          <p class="card-text">Otros no me querían ver,</p>
+          <p class="card-text">Pero siempre recuerdo,</p>
+          <p class="card-text">A quienes me tratan bien.&nbsp;</p>
+<br><br>
+                 </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+<div class="card">
+      </div>
+         <footer>
+      </footer>
+         </div>
+    <div class="col-md-4">
+      <div class="card">
+        <img src="../20231101_090956.jpg" alt="Card image cap" width="292" height="647" class="card-img-top">
+        
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">En mi corta vida</li>
+          <li class="list-group-item">llevo la esencia de mis padres</li>
+          <li class="list-group-item">decidiendo mi camino</li>
+        <li class="list-group-item">
+con su guía Inquebrantable
+</li>
+</ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
